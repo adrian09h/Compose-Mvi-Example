@@ -100,3 +100,7 @@ dependencies {
     testImplementation "org.jetbrains.kotlin:kotlin-stdlib:1.5.30"
     testImplementation "org.jetbrains.kotlin:kotlin-test-junit:1.5.10"
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
